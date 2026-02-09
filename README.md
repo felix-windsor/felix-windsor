@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://github.com/felix-windsor">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=36BCF7&center=true&vCenter=true&multiline=true&repeat=true&width=500&height=70&lines=Hey+there%2C+I'm+Felix+%F0%9F%91%8B;Builder+%7C+Explorer+%7C+LEGO+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=36BCF7&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=Hey+there%2C+I'm+Felix+%F0%9F%91%8B;Builder+%7C+Explorer+%7C+LEGO+Enthusiast" alt="Typing SVG" />
 </a>
 
 </div>
