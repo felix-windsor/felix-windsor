@@ -39,13 +39,12 @@ When I'm not coding: &nbsp; 🏸 Badminton &nbsp;|&nbsp; 🎣 Fishing &nbsp;|&nb
 
 ---
 
-<!--
 ### 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-woad-five.vercel.app/api?username=felix-windsor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-&nbsp;&nbsp;
+<!-- <img height="170" src="https://github-readme-stats-woad-five.vercel.app/api?username=felix-windsor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /> -->
+
 <img height="170" src="https://github-readme-stats-woad-five.vercel.app/api/top-langs/?username=felix-windsor&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
@@ -53,7 +52,6 @@ When I'm not coding: &nbsp; 🏸 Badminton &nbsp;|&nbsp; 🎣 Fishing &nbsp;|&nb
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=felix-windsor&theme=tokyonight&hide_border=true" />
 
 </div>
--->
 
 ---
 
