@@ -43,9 +43,9 @@ When I'm not coding: &nbsp; 🏸 Badminton &nbsp;|&nbsp; 🎣 Fishing &nbsp;|&nb
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=felix-windsor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats-woad-five.vercel.app/api?username=felix-windsor&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 &nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felix-windsor&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats-woad-five.vercel.app/api/top-langs/?username=felix-windsor&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
